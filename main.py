@@ -1,5 +1,5 @@
-# Made with ❤️ Natu
-# Girhub: https://github.com/RaoNatu
+# Made with ❤️ by Natu
+# Github: https://github.com/RaoNatu
 
 from pathlib import Path
 import pymupdf
